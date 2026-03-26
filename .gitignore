@@ -1,0 +1,5 @@
+node_modules/
+dist/
+bin/
+survival_log.json
+.env

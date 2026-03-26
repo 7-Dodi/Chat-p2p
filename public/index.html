@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>REDE DE SOBREVIVÊNCIA P2P v1.0</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="scanlines"></div>
+
+    <div id="app">
+      <header>
+        <div class="status-blink"></div>
+        <h1>SYSTEM::COMMS::P2P_NET</h1>
+        <div class="user-info">
+          Codinome: <span id="my-codename">Aguardando...</span>
+        </div>
+      </header>
+
+      <div id="main-container">
+        <aside id="sidebar">
+          <button id="btn-discover" class="btn-danger">
+            EMITIR SINAL DE PRESENÇA (UDP)
+          </button>
+
+          <div class="separator"></div>
+
+          <h3>CONTATOS CONHECIDOS</h3>
+          <ul id="contact-list"></ul>
+        </aside>
+
+        <section id="chat-section">
+          <div id="chat-header">
+            Falando com: <span id="target-codename">Ninguém selecionado</span>
+          </div>
+
+          <div id="chat-history">
+            <div class="msg system">
+              >> Sistema iniciado. Aguardando conexão...
+            </div>
+            <div class="msg system">
+              >> Use o botão ao lado para buscar sobreviventes.
+            </div>
+          </div>
+
+          <div id="chat-input-area">
+            <input
+              type="text"
+              id="msg-input"
+              placeholder="Digite sua mensagem tática..."
+              disabled
+            />
+            <button id="btn-send" disabled>ENVIAR</button>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="ui.js"></script>
+  </body>
+</html>
